@@ -11,7 +11,7 @@ rem add OpenCV DLLs to PATH for this session
 set "PATH=%OPENCV_BIN%;%PATH%"
 
 if "%~1"=="" (
-    set TARGET=greyscale_image_convertor.cu
+    set TARGET=image_blur.cu
 ) else (
     set TARGET=%1
 )
